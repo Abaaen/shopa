@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalpkiran - Secure Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+    <nav class="navbar navbar-solid">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Kalpkiran</a>
+        </div>
+    </nav>
+
+    <main class="container checkout-container fade-in">
+        <div class="checkout-wrapper glass-panel">
+            <div class="checkout-header">
+                <h2>Complete Your Order</h2>
+                <p>Please enter your details to finalize the purchase for <strong id="checkout-product-name">your item</strong>.</p>
+            </div>
+            
+            <form id="checkout-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="you@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Name Surname">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+91 90000 00000">
+                </div>
+                <div class="form-group">
+                    <label for="address">Full Address</label>
+                    <textarea id="address" name="address" required placeholder="House No, Street, City, State..." rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="pincode">Pin Code</label>
+                        <input type="text" id="pincode" name="pincode" required placeholder="799001">
+                    </div>
+                    <div class="form-group">
+                        <label for="landmark">Landmark</label>
+                        <input type="text" id="landmark" name="landmark" placeholder="Near monument">
+                    </div>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Total Payable: <span id="checkout-price">₹0</span></h3>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Process to Order</button>
+            </form>
+
+            <div id="success-message" class="success-message" style="display: none;">
+                <div class="success-icon">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 17.5 6.5 22 12 22Z" fill="#E8DCD1"/>
+                        <path d="M7.75 11.9999L10.58 14.8299L16.25 9.16992" stroke="#8C6A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h2>Order Confirmed!</h2>
+                <p>Thank you for shopping at Kalpkiran. We've received your details and will process your beautifully crafted dress shortly.</p>
+                <a href="index.html" class="btn btn-secondary mt-20">Return to Collection</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2 class="logo-footer">Kalpkiran</h2>
+                <p>Agartala, Tripura, India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
